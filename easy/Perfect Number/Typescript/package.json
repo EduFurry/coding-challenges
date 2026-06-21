@@ -1,0 +1,11 @@
+{
+  "name": "medal-challenge",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.42",
+    "tsx": "^4.6.0"
+  }
+}

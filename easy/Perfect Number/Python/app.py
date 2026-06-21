@@ -1,5 +1,5 @@
 def main() -> None:
-    print("Insira um número positivo para descobrir se é um número perfeito ou não.")
+    print("Insira um número positivo para descobrir se é um número perfeito ou não.")  # Enter a positive number to find out if it's a perfect number or not.
 
     while True:
         try:
@@ -8,7 +8,7 @@ def main() -> None:
                 continue
             break
         except:
-            print("Erro, tente novamente.")
+            print("Erro, tente novamente.")  # Error, try again.
             continue
 
     sum_div: int = 0
@@ -18,6 +18,7 @@ def main() -> None:
             sum_div += i
 
     print("É um número perfeito." if sum_div == num else "Não é um número perfeito.")
+    # [It's a perfect number.] : [It's not a perfect number.]
 
 
 if __name__ == "__main__":

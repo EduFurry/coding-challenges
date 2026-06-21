@@ -1,5 +1,4 @@
 {
-  "name": "medal-challenge",
   "type": "module",
   "scripts": {
     "dev": "tsx main.ts"

@@ -1,3 +1,5 @@
+## PT-BR
+
 ### Explicação da Lógica da Solução:
 
 1. **Entrada e Inicialização**:
@@ -24,14 +26,55 @@ Para todos os outros atletas, atribuímos suas classificações como strings, co
 
 A função retorna a lista atualizada onde os três melhores atletas recebem medalhas e os demais são classificados de acordo com suas respectivas posições no ranking.
 
-### Exemplo de Entrada:
+**Exemplo de Entrada:**
 
 ```python
 [5, 4, 3, 2, 1]
 ```
 
-### Exemplo de Saída:
+**Exemplo de Saída:**
 
 ```python
 ["Medalha de Ouro", "Medalha de Prata", "Medalha de Bronze", "4", "5"]
+```
+
+
+## EN
+
+### Explanation of the Solution Logic:
+
+1. **Input and Initialization**:
+
+The function input is a list of scores representing athletes, provided by the user.
+
+2. **Index Sorting**:
+
+Instead of sorting the scores themselves, we create a list of indices sorted by the score values in descending order. This helps us track the athletes' original positions when comparing their scores.
+
+3. **Medal Assignment**:
+
+Using the sorted indices, we assign medals to the top three athletes:
+
+- The athlete at the first index in the sorted list receives the "Gold Medal".
+- The athlete at the second index receives the "Silver Medal".
+- The athlete at the third index receives the "Bronze Medal".
+
+4. **Rank Assignment**:
+
+For all other athletes, we assign their ranks as strings, starting at rank 4 and going on.
+
+5. **Output**:
+
+The function returns the updated list where the top three athletes receive medals and the others are ranked according to their respective positions.
+
+**Example Input:**
+
+```python
+[5, 4, 3, 2, 1]
+```
+
+**Example Output:**
+
+```python
+["Gold Medal", "Silver Medal", "Bronze Medal", "4", "5"]
 ```
